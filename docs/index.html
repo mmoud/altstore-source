@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohit's collection of open-source iPhone apps, ready to install with AltStore Classic.">
+  <meta name="theme-color" content="#f6f8fc">
+  <title>Mohit's Apps — One AltStore source</title>
+  <link rel="icon" href="assets/openscreens.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar wrap"><a class="wordmark" href="./"><span class="brand-icon" aria-hidden="true">M</span> Mohit's Apps</a><a class="quiet-link" href="https://github.com/mmoud/altstore-source">View on GitHub <span aria-hidden="true">↗</span></a></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">FOR ALTSTORE CLASSIC</p>
+      <h1 id="page-title">A small library.<br><span>One source.</span></h1>
+      <p class="lead">Add this collection once. Browse, install and update its apps right inside AltStore.</p>
+      <div class="actions"><a id="add-source" class="button primary" href="altstore://source?url=https%3A%2F%2Fmmoud.github.io%2Faltstore-source%2Fsource.json">Add to AltStore</a><button id="copy-source" class="button secondary" type="button">Copy source URL</button></div>
+      <p class="source-address"><a id="source-url" href="source.json">https://mmoud.github.io/altstore-source/source.json</a></p>
+      <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+    </section>
+    <section aria-labelledby="library-title" class="library">
+      <div class="section-heading"><h2 id="library-title">The collection</h2><span id="app-count">Loading apps…</span></div>
+      <div id="apps" class="app-list" aria-live="polite"></div>
+      <noscript><p>OpenScreens 1.3.0 is available. <a href="https://github.com/mmoud/altstore-source/releases/tag/openscreens-1.3.0-5">Download it from GitHub Releases</a>, or add the source URL above to AltStore.</p></noscript>
+    </section>
+    <section class="how-it-works" aria-labelledby="install-title">
+      <h2 id="install-title">From this page to your iPhone.</h2>
+      <ol><li><span>01</span><div><h3>Add the source</h3><p>Open this page on your iPhone and tap Add to AltStore. You can also paste the source URL into AltStore's Sources screen.</p></div></li><li><span>02</span><div><h3>Choose your app</h3><p>Open the collection in AltStore and tap Get. AltStore signs the app with your Apple Account before installing it.</p></div></li><li><span>03</span><div><h3>Keep it refreshed</h3><p>Refresh AltStore and your installed apps before their signatures expire. A free Apple Account uses seven-day signatures.</p></div></li></ol>
+    </section>
+    <aside class="note"><strong>Independent builds, original authors.</strong><p>These are independently packaged open-source apps. Each app remains the work of its original developer. The IPA files are unsigned and require AltStore to sign them. Device installation has not yet been verified for the initial OpenScreens build.</p></aside>
+  </main>
+  <footer class="wrap"><span>Mohit's Apps</span><nav aria-label="Footer"><a href="source.json">Source feed</a><a href="https://github.com/mmoud/altstore-source/releases">Downloads</a><a href="https://github.com/mmoud/altstore-source/tree/main/licenses">Licenses</a></nav></footer>
+</body>
+</html>

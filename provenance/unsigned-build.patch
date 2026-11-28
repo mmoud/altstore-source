@@ -1,0 +1,52 @@
+diff --git a/OpenScreens.xcodeproj/project.pbxproj b/OpenScreens.xcodeproj/project.pbxproj
+index 480fd05..e543407 100644
+--- a/OpenScreens.xcodeproj/project.pbxproj
++++ b/OpenScreens.xcodeproj/project.pbxproj
+@@ -46,10 +46,10 @@
+ 		98E870A4338DEB424CCC0C5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+ 		9D1B1FE9A421BC617637517E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+ 		9E7349B5B05A9A64AABCEBCF /* OpenScreensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenScreensApp.swift; sourceTree = "<group>"; };
+-		A0937001AED5B5953955D719 /* OpenScreens iOS UITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "OpenScreens iOS UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
++		A0937001AED5B5953955D719 /* OpenScreens iOS UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "OpenScreens iOS UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+ 		B38BF83644E851B10DD4C16D /* SessionUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionUITests.swift; sourceTree = "<group>"; };
+-		C745C133F3E103C9B3E9DC77 /* OpenScreens iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "OpenScreens iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+-		DFBFEF18A160FF6EB209740A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
++		C745C133F3E103C9B3E9DC77 /* OpenScreens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenScreens.app; sourceTree = BUILT_PRODUCTS_DIR; };
++		DFBFEF18A160FF6EB209740A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+ 		E2BF213BE8A90354C517D92D /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+ 		EEC6DFC7177B27E13751098A /* ConnectIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectIntent.swift; sourceTree = "<group>"; };
+ /* End PBXFileReference section */
+@@ -172,7 +172,7 @@
+ 			isa = PBXGroup;
+ 			children = (
+ 				A0937001AED5B5953955D719 /* OpenScreens iOS UITests.xctest */,
+-				C745C133F3E103C9B3E9DC77 /* OpenScreens iOS.app */,
++				C745C133F3E103C9B3E9DC77 /* OpenScreens.app */,
+ 				9435DCF3227A4B7B8F8D2DB7 /* OpenScreens.app */,
+ 			);
+ 			name = Products;
+@@ -240,7 +240,7 @@
+ 				EAEF0BF6A02CC4E68BB2097E /* OpenScreensCore */,
+ 			);
+ 			productName = "OpenScreens iOS";
+-			productReference = C745C133F3E103C9B3E9DC77 /* OpenScreens iOS.app */;
++			productReference = C745C133F3E103C9B3E9DC77 /* OpenScreens.app */;
+ 			productType = "com.apple.product-type.application";
+ 		};
+ /* End PBXNativeTarget section */
+@@ -352,6 +352,7 @@
+ 		24C01A35A022375921496861 /* Debug */ = {
+ 			isa = XCBuildConfiguration;
+ 			buildSettings = {
++				CODE_SIGNING_ALLOWED = NO;
+ 				CODE_SIGN_ENTITLEMENTS = Apps/iOS/OpenScreens.entitlements;
+ 				CODE_SIGN_IDENTITY = "iPhone Developer";
+ 				INFOPLIST_FILE = Apps/iOS/Info.plist;
+@@ -521,6 +522,7 @@
+ 		D238B8D0443B86CF9D815D5C /* Release */ = {
+ 			isa = XCBuildConfiguration;
+ 			buildSettings = {
++				CODE_SIGNING_ALLOWED = NO;
+ 				CODE_SIGN_ENTITLEMENTS = Apps/iOS/OpenScreens.entitlements;
+ 				CODE_SIGN_IDENTITY = "iPhone Developer";
+ 				INFOPLIST_FILE = Apps/iOS/Info.plist;

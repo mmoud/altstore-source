@@ -1,0 +1,21 @@
+{
+  "repository": "mmoud/altstore-source",
+  "sourceURL": "https://mmoud.github.io/altstore-source/source.json",
+  "name": "Mohit's Apps",
+  "identifier": "io.github.mmoud.apps",
+  "description": "A personal collection of independently built open-source apps for AltStore Classic.",
+  "apps": {
+    "com.burakgon.openscreens": {
+      "name": "OpenScreens",
+      "developerName": "Burak Goncu",
+      "subtitle": "Your Mac, from your iPhone.",
+      "localizedDescription": "Remote desktop for Mac, iPhone and iPad. Connect to Apple's Screen Sharing with High Performance mode, audio and a desktop that adapts to your screen. Also supports VNC, SSH tunnels and SFTP. This is an independent unsigned build of the official v1.3.0 source, prepared for AltStore to sign. iCloud library sync is unavailable in this free-account build; the local library works normally. Requires iOS or iPadOS 26 or later.",
+      "iconURL": "https://mmoud.github.io/altstore-source/assets/openscreens.png",
+      "tintColor": "#3663F5",
+      "category": "utilities",
+      "screenshots": [{"imageURL": "https://mmoud.github.io/altstore-source/assets/openscreens-session.png", "width": 644, "height": 1400}],
+      "upstream": "https://github.com/burakgon/OpenScreens",
+      "sourceCommit": "49db085c716ae650440c87eb953eda778aeff715"
+    }
+  }
+}

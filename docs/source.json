@@ -1,0 +1,46 @@
+{
+  "name": "Mohit's Apps",
+  "identifier": "io.github.mmoud.apps",
+  "subtitle": "A small library. One source.",
+  "description": "A personal collection of independently built open-source apps for AltStore Classic.",
+  "website": "https://mmoud.github.io/altstore-source/",
+  "iconURL": "https://mmoud.github.io/altstore-source/assets/openscreens.png",
+  "tintColor": "#3663F5",
+  "apps": [
+    {
+      "bundleIdentifier": "com.burakgon.openscreens",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "5",
+          "minOSVersion": "26.0",
+          "size": 10553843,
+          "date": "2026-11-28T23:15:00Z",
+          "downloadURL": "https://github.com/mmoud/altstore-source/releases/download/openscreens-1.3.0-5/OpenScreens-1.3.0.ipa"
+        }
+      ],
+      "name": "OpenScreens",
+      "developerName": "Burak Goncu",
+      "subtitle": "Your Mac, from your iPhone.",
+      "localizedDescription": "Remote desktop for Mac, iPhone and iPad. Connect to Apple's Screen Sharing with High Performance mode, audio and a desktop that adapts to your screen. Also supports VNC, SSH tunnels and SFTP. This is an independent unsigned build of the official v1.3.0 source, prepared for AltStore to sign. iCloud library sync is unavailable in this free-account build; the local library works normally. Requires iOS or iPadOS 26 or later.",
+      "iconURL": "https://mmoud.github.io/altstore-source/assets/openscreens.png",
+      "tintColor": "#3663F5",
+      "category": "utilities",
+      "screenshots": [
+        {
+          "imageURL": "https://mmoud.github.io/altstore-source/assets/openscreens-session.png",
+          "width": 644,
+          "height": 1400
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "OpenScreens uses Face ID to keep your saved computers private.",
+          "NSLocalNetworkUsageDescription": "OpenScreens looks for computers on your network that you can connect to, and connects to the ones you choose."
+        }
+      }
+    }
+  ],
+  "news": []
+}

@@ -126,6 +126,9 @@ def update(path: Path, tag: str, date: str | None = None) -> dict:
         'iconURL': config['apps'][bundle]['iconURL'], 'tintColor': '#3663F5',
         'apps': [], 'news': [],
     }
+    source.update({'name': config['name'], 'identifier': config['identifier'],
+                   'description': config['description'],
+                   'iconURL': next(iter(config['apps'].values()))['iconURL']})
     record = next((app for app in source['apps'] if app['bundleIdentifier'] == bundle), None)
     if record is None:
         record = {'bundleIdentifier': bundle, 'versions': []}

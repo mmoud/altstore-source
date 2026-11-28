@@ -4,7 +4,7 @@
   "subtitle": "A small library. One source.",
   "description": "A personal collection of independently built open-source apps for AltStore Classic.",
   "website": "https://mmoud.github.io/altstore-source/",
-  "iconURL": "https://mmoud.github.io/altstore-source/assets/openscreens.png",
+  "iconURL": "https://raw.githubusercontent.com/mmoud/altstore-source/main/docs/assets/openscreens.png",
   "tintColor": "#3663F5",
   "apps": [
     {

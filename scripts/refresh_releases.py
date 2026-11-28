@@ -8,10 +8,16 @@ import tempfile
 from catalog import ROOT, inspect_ipa, update
 
 event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
-release = event['release']
+repository = json.loads((ROOT / 'catalog.json').read_text())['repository']
+release = event.get('release')
+if release is None:
+    latest = json.loads(subprocess.check_output(['gh','release','view','--repo',repository,
+        '--json','tagName,isDraft,isPrerelease,publishedAt,assets'],text=True))
+    release = {'tag_name':latest['tagName'],'draft':latest['isDraft'],
+        'prerelease':latest['isPrerelease'],'published_at':latest['publishedAt'],
+        'assets':latest['assets']}
 if release.get('draft') or release.get('prerelease'):
     raise SystemExit('Only published stable releases are added to the catalogue.')
-repository = json.loads((ROOT / 'catalog.json').read_text())['repository']
 assets = [asset['name'] for asset in release['assets'] if asset['name'].lower().endswith('.ipa')]
 if not assets:
     raise SystemExit('No IPA attached; source unchanged.')

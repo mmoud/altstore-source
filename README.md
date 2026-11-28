@@ -4,6 +4,7 @@ A personal, public AltStore Classic source for independently built open-source i
 
 - **App page:** https://mmoud.github.io/altstore-source/
 - **Add this source:** https://mmoud.github.io/altstore-source/source.json
+- **Raw source fallback:** https://raw.githubusercontent.com/mmoud/altstore-source/main/docs/source.json
 - **IPA downloads:** https://github.com/mmoud/altstore-source/releases
 
 Add the source URL once in AltStore Classic's Sources screen. Install apps from the collection; AltStore signs each IPA using your Apple Account. Free-account signatures need refreshing before their seven-day expiry. There is no need to rebuild an unchanged app for a signature refresh.

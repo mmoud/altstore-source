@@ -23,12 +23,12 @@
       "developerName": "Burak Goncu",
       "subtitle": "Your Mac, from your iPhone.",
       "localizedDescription": "Remote desktop for Mac, iPhone and iPad. Connect to Apple's Screen Sharing with High Performance mode, audio and a desktop that adapts to your screen. Also supports VNC, SSH tunnels and SFTP. This is an independent unsigned build of the official v1.3.0 source, prepared for AltStore to sign. iCloud library sync is unavailable in this free-account build; the local library works normally. Requires iOS or iPadOS 26 or later.",
-      "iconURL": "https://mmoud.github.io/altstore-source/assets/openscreens.png",
+      "iconURL": "https://raw.githubusercontent.com/mmoud/altstore-source/main/docs/assets/openscreens.png",
       "tintColor": "#3663F5",
       "category": "utilities",
       "screenshots": [
         {
-          "imageURL": "https://mmoud.github.io/altstore-source/assets/openscreens-session.png",
+          "imageURL": "https://raw.githubusercontent.com/mmoud/altstore-source/main/docs/assets/openscreens-session.png",
           "width": 644,
           "height": 1400
         }

@@ -1,4 +1,4 @@
-# Mohit's Apps
+# mmoud personal apps
 
 A personal, public AltStore Classic source for independently built open-source iPhone apps.
 
